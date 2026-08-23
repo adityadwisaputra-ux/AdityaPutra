@@ -1,5 +1,5 @@
 # AdityaPutra
-# 💫 About Me:
+# 
 👨‍💻 About Me<br><br>Hi! I'm Aditya Dwi Saputra, an Informatics Engineering Student passionate about technology and software development.<br><br>🎓 Informatics Engineering Student<br>💻 Interested in Software Development & Technology<br>🌱 Currently learning and improving my programming skills<br>🚀 Building projects to gain experience and explore new technologies<br><br>I believe that every line of code is a step toward becoming a better developer.<br><br>Thanks for visiting my profile! ✨
 
 
